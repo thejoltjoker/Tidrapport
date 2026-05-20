@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tidrapport.Api", "Tidrapport.Api\Tidrapport.Api.csproj", "{84E661D7-91FF-4AC0-A477-405D3B1739E9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tidrapport.Tests", "Tidrapport.Tests\Tidrapport.Tests.csproj", "{62659025-B098-45AB-AEAC-BF90AFFE4902}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{84E661D7-91FF-4AC0-A477-405D3B1739E9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{84E661D7-91FF-4AC0-A477-405D3B1739E9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{84E661D7-91FF-4AC0-A477-405D3B1739E9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{84E661D7-91FF-4AC0-A477-405D3B1739E9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{62659025-B098-45AB-AEAC-BF90AFFE4902}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62659025-B098-45AB-AEAC-BF90AFFE4902}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62659025-B098-45AB-AEAC-BF90AFFE4902}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62659025-B098-45AB-AEAC-BF90AFFE4902}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
