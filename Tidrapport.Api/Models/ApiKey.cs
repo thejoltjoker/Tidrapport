@@ -2,7 +2,7 @@ namespace Tidrapport.Api.Models;
 
 public class ApiKey
 {
-    public Guid Id { get; set; }
+    public Guid Id { get; set; } = Guid.NewGuid();
     public string Key { get; set; }
     public string Description { get; set; }
     public DateTime CreatedAt { get; set; }
